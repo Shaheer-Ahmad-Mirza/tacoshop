@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tacos Shop</title>
+    <link rel="icon" href="images/tacos-logo.png" type="image/png">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        table, th, td, tr {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 0.5rem;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .our-tacos {
+            border: 1px solid black;
+            padding: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="top">Welcome to Tacos Shop!</h1>
+    <nav class="main navigation">
+        <a href="#aboutTS">About TS</a>
+        &nbsp;&nbsp;&nbsp;&nbsp;<a href="#menu">Our Menu</a>
+        &nbsp;&nbsp;&nbsp;&nbsp;<a href="hours.html" target="_blank">Store Hours</a>
+        &nbsp;&nbsp;&nbsp;&nbsp;<a href="contact.html" target="_blank">Contact Us</a>
+    </nav>
+    <br>
+    <div class="tacos image">
+        <figure>
+            <img src="images/tacos.webp" alt="Chocolate Tacos" width="500" height="300">
+            <figcaption>Chocolate Tacos</figcaption>
+        </figure>
+    </div>
+    <hr>
+    <section id="aboutTS">
+        <h2>About <abbr title="Tacos Shop">TS</abbr></h2>
+        <p><abbr title="Tacos Shop">TS</abbr> was founded on August 21, 2025. Our shop was built from a <strong>love of tacos 🌮🌮🌮</strong>. We hope our shop adds a unique and interesting to our town.</p>
+        <h3>Tacos Trivia</h3>
+        <details>
+            <summary>When did tacos first appear in the United States?</summary>
+            <p>Tacos first appeared in the United States in the early 1900s, when Mexican migrants brought their traditional foods across the border.</p>
+        </details>
+    </section>
+    <hr>
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <br>
+        <table>
+            <caption class="our-tacos">Our Tacos</caption>
+            <thead>
+                <tr>
+                    <th>Tacos</th>
+                    <th>Qty</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="3">Crunchy</td>
+                    <td>1</td>
+                    <td>$1.50</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>$2.50</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>$3.25</td>
+                </tr>
+                <tr>
+                    <td rowspan="3">Soft</td>
+                    <td>1</td>
+                    <td>$2.00</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>$3.50</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>$4.50</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">Chips & Salsa $2.00</td>
+                </tr>
+            </tfoot>
+        </table>
+        <br>
+        <a href="#top">Back to Top</a>
+        <br>
+        <hr>
+    </section>
+</body>
+<footer>
+    <p>Copyright &copy; Tacos Shop</p>
+</footer>
+</html>
