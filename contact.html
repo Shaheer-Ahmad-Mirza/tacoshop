@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="icon" href="images/taco.png" type="image/png">
+</head>
+<body>
+    <h1>Contact Us</h1>
+    <nav class="main navigation">
+        <a href="index.html">Home</a>
+        &nbsp;&nbsp;&nbsp;&nbsp;<a href="index.html#aboutTS">About TS</a>
+        &nbsp;&nbsp;&nbsp;&nbsp;<a href="index.html#menu">Our Menu</a>
+        &nbsp;&nbsp;&nbsp;&nbsp;<a href="hours.html">Store Hours</a>
+    </nav>
+    <br>
+    <figure>
+        <img src="images/tacos tray.jpg" alt="Tacos Tray" width="400" height="230">
+        <figcaption>Tacos Shop Tacos</figcaption>
+    </figure>
+    <br>
+    <hr>
+    <h2>Our Contact Form</h2>
+    <form action="http://localhost:8000" method="POST">
+        <fieldset>
+            <legend>Send Us A Message</legend>
+            <br>
+            <label>Name:</label><br>
+            <input type="text" name="Name" placeholder="Enter your name" required><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="E-mail" placeholder="Enter your email" required><br><br>
+
+            <label>Message:</label><br>
+            <textarea name="Message" placeholder="Enter your message" required rows="6" cols="60"></textarea><br><br>
+
+            <button type="submit">Submit</button>
+            &nbsp;&nbsp;&nbsp;&nbsp;<button type="reset">Reset Form</button>
+        </fieldset>
+    </form>
+
+    <script src="form.js"></script>
+</body>
+<footer>
+    <br>
+    <hr>
+    <p>Copyright &copy; Tacos Shop</p>
+</footer>
+</html>
